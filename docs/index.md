@@ -23,7 +23,6 @@ FSharp.CloudAgent provides a simple framework to easily distribute workloads ove
 ## Maintainers
 
 - [@isaacabraham](https://github.com/isaacabraham)
-- [@jkone27](https://github.com/jkone27)
 
 ## Get Started
 

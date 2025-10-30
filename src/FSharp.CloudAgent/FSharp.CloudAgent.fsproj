@@ -12,7 +12,7 @@
     <OutputPath>..\..\bin\</OutputPath>
     <DocumentationFile>FSharp.CloudAgent.XML</DocumentationFile>
     <!-- NuGet metadata -->
-    <Authors>isaacabraham,jkone27</Authors>
+    <Authors>isaacabraham</Authors>
     <Description>Cloud Agent library for F# - distributed actor and messaging patterns.</Description>
     <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
     <PackageReadmeFile>README.md</PackageReadmeFile>
